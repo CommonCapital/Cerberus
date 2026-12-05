@@ -29,7 +29,6 @@
         "zod": "^4.6.7",
       },
       "devDependencies": {
-        "@cerberus/server": "workspace:*",
         "@types/bun": "latest",
         "@types/react": "^19.3.0",
       },

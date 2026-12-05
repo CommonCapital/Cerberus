@@ -10,10 +10,10 @@
   "scripts": {
     "dev": "bun run --watch src/main.ts",
     "build": "bun build src/main.ts --outdir dist --target bun",
+    "typecheck": "tsc --noEmit",
     "test": "bun test src"
   },
   "devDependencies": {
-    "@cerberus/server": "workspace:*",
     "@types/bun": "latest",
     "@types/react": "^19.3.0"
   },
