@@ -12,14 +12,14 @@
     "postinstall": "bun run --cwd ../database db:generate"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^4.0.106",
-    "@ai-sdk/openai": "^4.0.121",
+    "@ai-sdk/anthropic": "^4.0.113",
+    "@ai-sdk/openai": "^4.0.127",
     "@hono/zod-validator": "^0.9.1",
     "@cerberus/database": "workspace:*",
     "@cerberus/shared": "workspace:*",
     "ai": "^7.0.177",
     "dotenv": "^18.0.10",
-    "hono": "^4.13.19",
+    "hono": "^4.13.23",
     "zod": "^4.6.7"
   }
 }
