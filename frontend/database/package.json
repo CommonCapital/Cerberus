@@ -12,7 +12,7 @@
     "db:push": "RUST_LOG=info bunx prisma db push"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "prisma": "^7.10.1"
   },
   "dependencies": {
